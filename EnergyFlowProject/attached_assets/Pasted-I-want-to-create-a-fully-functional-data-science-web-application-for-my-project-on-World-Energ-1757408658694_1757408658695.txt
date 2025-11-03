@@ -1,0 +1,60 @@
+I want to create a fully functional **data science web application** for my project on **World Energy Consumption Analysis**. 
+
+Please generate a **Python-based interactive website** using **Streamlit** (or optionally Flask if preferred) that accomplishes the following:
+
+1. **File Upload**
+   - Allow users to upload a CSV file containing global energy consumption data.
+   - Expected columns: Country, Year, Total_Energy_Consumption, Coal, Oil, Natural_Gas, Nuclear, Hydro, Solar, Wind, Other_Renewables, GDP, Population.
+   - Validate the uploaded file and show an error if required columns are missing.
+
+2. **Data Preprocessing**
+   - Handle missing values:
+       - Fill missing energy source values with 0.
+       - Fill missing GDP or Population using forward fill.
+   - Ensure numeric columns are properly formatted.
+   - Calculate additional columns:
+       - Renewable_Total = Hydro + Solar + Wind + Other_Renewables
+       - Renewable_Percentage = Renewable_Total / Total_Energy_Consumption * 100
+       - Energy_Per_Capita = Total_Energy_Consumption / Population
+
+3. **Data Analysis and Visualization**
+   - Show a **summary table** with basic statistics for each numeric column.
+   - Interactive plots:
+       - Line chart of **global total energy consumption over time**.
+       - Bar chart of **top 10 energy-consuming countries**.
+       - Stacked area chart of **energy sources (Coal, Oil, Gas, Nuclear, Renewable_Total) over years**.
+       - Pie chart showing **energy source share** for a selected year.
+       - Heatmap or choropleth map showing **energy consumption per capita by country**.
+   - Allow filtering by country, year, or region.
+
+4. **Correlation Analysis**
+   - Compute correlations between:
+       - Total energy consumption and GDP.
+       - Total energy consumption and Population.
+       - Renewable percentage and GDP.
+   - Display correlation matrix as a heatmap.
+
+5. **Forecasting (Optional)**
+   - Add a feature to forecast **future energy consumption** for a selected country using a simple **time series model (ARIMA or Prophet)**.
+   - Show a line chart with historical and predicted values.
+
+6. **User Interface**
+   - Sidebar for **filters**: Country, Year, Energy Source.
+   - Main page to show:
+       - File upload
+       - Data summary
+       - Charts
+       - Correlation analysis
+       - Forecast results (if selected)
+   - Use interactive Streamlit widgets like `selectbox`, `slider`, `multiselect` for filters.
+
+7. **Download Option**
+   - Allow users to download the processed dataset (with new columns) as a CSV.
+
+8. **Code Quality**
+   - Include clear **comments** explaining each step.
+   - Make it **modular**, with functions for preprocessing, visualization, and analysis.
+   - Use **Plotly or Matplotlib/Seaborn** for visualizations.
+   - Ensure **responsive and interactive layout**.
+
+Please generate the **complete Python code**, ready to run in Replit, with all dependencies listed (like pandas, numpy, streamlit, plotly, seaborn, prophet). Make it beginner-friendly, so I can learn from it as well.
